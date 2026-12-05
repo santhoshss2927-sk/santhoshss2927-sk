@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner.png" width="100%" />
+</p>
 <h1 align="center">Hi 👋, I'm Santhosh</h1>
 <h3 align="center">🚀 Student | Aspiring Developer | Tech Enthusiast</h3>
 
